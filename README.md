@@ -8,7 +8,7 @@ and anything else that speaks MCP) can operate Equinix Fabric directly.
 
 | Plugin | Skills | MCP server |
 |---|---|---|
-| `equinix-fabric` | `show-fabric-inventory`, `manage-fabric-connection`, `manage-fabric-network`, `manage-cloud-router` | `https://mcp.equinix.com/fabric` |
+| `equinix-fabric` | `show-fabric-inventory`, `manage-fabric-connection`, `manage-fabric-network`, `manage-fabric-port`, `manage-service-profile`, `manage-cloud-router` | `https://mcp.equinix.com/fabric` |
 
 - **`show-fabric-inventory`** — search and list connections, ports, cloud routers, service
   tokens, route filters, route aggregations, and time services.
@@ -17,6 +17,10 @@ and anything else that speaks MCP) can operate Equinix Fabric directly.
   including port-to-port, port-to-network, port-to-AWS, and FCR-to-port.
 - **`manage-fabric-network`** — plan, create, look up, compare, and update Fabric private
   multipoint networks (EVP-LAN, EVP-Tree, EP-LAN, EP-Tree), including port compatibility checks.
+- **`manage-fabric-port`** — create Fabric ports, update a port's name, encapsulation, or LAG
+  setting, and attach physical ports to an existing LAG.
+- **`manage-service-profile`** — create, update, and change the visibility of marketplace
+  service profiles (L2), search and view profiles as seller or buyer, and list a profile's metros.
 - **`manage-cloud-router`** — create/update Fabric Cloud Routers, configure BGP (IPv4/IPv6),
   and manage route filters, route filter rules, route aggregations, and aggregation rules.
 
@@ -44,6 +48,8 @@ fabric-agent-plugins/                # the equinix-fabric plugin
     ├── show-fabric-inventory/SKILL.md
     ├── manage-fabric-connection/SKILL.md
     ├── manage-fabric-network/SKILL.md
+    ├── manage-fabric-port/SKILL.md
+    ├── manage-service-profile/SKILL.md
     └── manage-cloud-router/SKILL.md
 ```
 
